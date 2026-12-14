@@ -3,9 +3,17 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Presentation</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.0.4/dist/reveal.css">
-    <link rel="stylesheet" href="https://jsdelivr.net">
+    <title>GEO 109 — Lecture 01</title>
+    <script>
+      const revealBase = "https:" + "https://jsdelivr.net";
+      [
+        "/dist/reset.css",
+        "/dist/reveal.css",
+        "/dist/theme/black.css"
+      ].forEach((path) => {
+        document.write(`<link rel="stylesheet" href="${revealBase}${path}">`);
+      });
+    </script>
   </head>
   <body>
     <div class="reveal">
@@ -19,9 +27,15 @@
       </div>
     </div>
 
-    <script src="https://jsdelivr.net"></script>
-    <script src="https://jsdelivr.net"></script>
-    <script src="https://jsdelivr.net"></script>
+    <script>
+      [
+        "/dist/reveal.js",
+        "/plugin/markdown/markdown.js",
+        "/plugin/notes/notes.js"
+      ].forEach((path) => {
+        document.write(`<script src="${revealBase}${path}"><\/script>`);
+      });
+    </script>
     <script>
       Reveal.initialize({
         hash: true,
